@@ -1,0 +1,6 @@
+{
+  "name": "Esthman Integrated Services",
+  "description": "Official corporate website for Esthman Integrated Services — a Nigerian construction, civil engineering, and project management company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
